@@ -1,5 +1,5 @@
 //max element of the array
-public class array {
+public class maxElement {
     public static void main(String[] args){
         int[] arr={106,4,509,9,80,67,45};
         int max = arr[0];
